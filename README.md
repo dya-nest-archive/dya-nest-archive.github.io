@@ -1,4 +1,3 @@
-# Cryptography Lab
+# dya-nest-archive.github.io
 
-Interactive cryptography learning and simulation (24 algorithms, EN/AR). Presented by Albushra Technology.
-Educational use only. Short links: https://dya-nest-archive.github.io/<algorithm>/ (for example /elgamal/).
+Site root. The Cryptography Lab lives at /lab/ (short links /lab/<algorithm>/).
