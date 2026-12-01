@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptography Lab</title>
+<meta name="description" content="Interactive Cryptography Learning & Simulation Platform">
+<meta name="description" content="Interactive learning and simulation of 24 cryptography algorithms, step by step. | تعلّم ومحاكاة تفاعلية لـ 24 خوارزمية تشفير، خطوة بخطوة.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Cryptography Lab | مختبر التشفير"><meta property="og:title" content="Cryptography Lab | مختبر التشفير"><meta property="og:description" content="Interactive learning and simulation of 24 cryptography algorithms, step by step. | تعلّم ومحاكاة تفاعلية لـ 24 خوارزمية تشفير، خطوة بخطوة."><meta property="og:url" content="https://dya-nest-archive.github.io/">
+<meta property="og:image" content="https://dya-nest-archive.github.io/og/site.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cryptography Lab | مختبر التشفير"><meta name="twitter:image" content="https://dya-nest-archive.github.io/og/site.jpg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" id="fav" href="assets/bashri/mark-192.png" type="image/png"><script>document.getElementById("fav").href=new URL("assets/bashri/mark-192.png",document.baseURI.split("#")[0]).href</script>
+</head>
+<body>
+<a class="skip" href="#view" data-i18n="skip">Skip to content</a>
+<header class="topbar">
+  <button id="menuBtn" class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+  <a class="brand" href="#/"><span class="logo">🔐</span><span data-i18n="brand">Cryptography Lab</span></a>
+  <div class="spacer"></div>
+  <div class="sound-ctl" role="group" aria-label="Sound">
+    <button id="soundBtn" class="icon-btn" aria-pressed="true" title="Sound">🔊</button>
+    <input id="volume" type="range" min="0" max="100" value="40" aria-label="Volume">
+  </div>
+  <button id="themeBtn" class="icon-btn" aria-label="Theme" title="Theme">🌙</button>
+  <a id="verLink" class="btn small" href="/crypto-lab-site/" title="v1 (simpler)">← v1</a>
+  <button id="langBtn" class="btn small" aria-label="Language">العربية</button>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Navigation"></nav>
+  <main id="view" tabindex="-1"><p class="boot" style="padding:2rem;font:600 1.1rem system-ui;opacity:.7">Loading Cryptography Lab… / جارٍ التحميل…</p></main>
+</div>
+<footer id="siteFooter" class="site-footer"></footer>
+<div id="scrim" class="scrim"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="dist/app.js"></script>
+<script>window.__SHARE='';</script>
+<script>
+var ROOTURL=document.baseURI.split('#')[0];
+window.addEventListener('load',function(){setTimeout(function(){
+var l=document.createElement('link');l.rel='stylesheet';l.href=new URL('vendor/katex/katex.min.css',ROOTURL).href;document.head.appendChild(l);
+var s=document.createElement('script');s.src=new URL('vendor/katex/katex.min.js',ROOTURL).href;s.onload=function(){window.dispatchEvent(new Event('katex-ready'))};document.head.appendChild(s);},50);});
+</script>
+</body>
+</html>
