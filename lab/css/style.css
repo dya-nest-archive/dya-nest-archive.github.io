@@ -194,3 +194,5 @@ section>div,.deep-box{min-width:0;max-width:100%}
 .vf-viz{align-self:center;max-width:100%}.vf-viz svg{max-width:240px}
 @media(prefers-reduced-motion:reduce){.vt.cur,.vgrid tr.rowhl td,.vf-it.new{animation:none!important}.vf-tok{animation:none!important;inset-inline-start:calc(50% - 3rem)}}
 @media(max-width:420px){.vc{height:1.8rem;font-size:.85rem}.vt{width:1.35rem;height:1.7rem;font-size:.85rem}.vf-top{grid-template-columns:3.4rem 1fr 3.4rem}}
+.vexp{margin:.2rem 0 .9rem;padding:.65rem .9rem;border-radius:12px;background:rgba(var(--vcs),.08);border:1px dashed rgba(var(--vcs),.55)}
+.vexp[hidden]{display:none}.vexp b{display:block;color:var(--vc);font-size:.85rem;margin-bottom:.2rem}.vexp p{margin:0;line-height:1.75;font-size:.98rem}
